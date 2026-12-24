@@ -1,0 +1,10 @@
+export type Project = {
+ name: string; description: string; technologies: string[]; github: string;
+ demo?: string; preview?: string; features: string[]; process: string; outcome: string;
+};
+export const projects: Project[] = [
+ {name:"RideGo", description:"An online transportation management system. I collaborated on the frontend and UI, integrated it with the backend and deployed the application to Vercel.", technologies:["Frontend","UI design","Vercel"], github:"https://github.com/dhruvvansh8768-netizen/Online-Transportation", features:["Online transportation management","Frontend and backend integration"], process:"Collaborated with a teammate on the interface and integrated it with the backend.", outcome:"Deployed the academic project on Vercel."},
+ {name:"Student Mate", description:"An AI study application for organizing study material, explanations, quizzes and revision. I led a four-member team and developed the frontend and UI.", technologies:["Frontend","UI design","AI study tools"], github:"https://github.com/dhruvvansh8768-netizen/STUDENT-MATE", features:["Study material organization","AI explanations, quizzes and revision tools"], process:"Led a four-member team at the IIT Mandi online hackathon and built the interface.", outcome:"Created a collaborative hackathon study application."},
+ {name:"Grid Cast", description:"A hackathon project where I led the team and developed the frontend and UI design.", technologies:["Frontend","UI design"], github:"https://github.com/Hetvihol99/GRID-CAST", features:["Frontend interface","UI design"], process:"Led the hackathon team and worked on the frontend at DA-IICT, Gandhinagar.", outcome:"Delivered the project with the team."},
+ {name:"Rime Voice Agent", description:"A voice-agent project I built independently for the IIT Roorkee hackathon.", technologies:["Voice agent","Hackathon"], github:"https://github.com/dhruvvansh8768-netizen/rime-voice-agent", features:["Voice-agent interaction"], process:"Built the project independently as a solo hackathon participant.", outcome:"Completed a voice-agent project for the hackathon."}
+];

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560">
+<defs>
+<linearGradient id="body"><stop stop-color="#fd304a"/><stop offset=".28" stop-color="#531524"/><stop offset=".55" stop-color="#171820"/><stop offset=".8" stop-color="#15434d"/><stop offset="1" stop-color="#60edf5"/></linearGradient>
+<linearGradient id="face" x1="0" x2="1" y1=".3" y2=".6"><stop stop-color="#ff4558"/><stop offset=".22" stop-color="#8d2638"/><stop offset=".55" stop-color="#25202a"/><stop offset=".83" stop-color="#216070"/><stop offset="1" stop-color="#6ae7ee"/></linearGradient>
+<linearGradient id="hair"><stop stop-color="#9b2638"/><stop offset=".3" stop-color="#17151d"/><stop offset=".7" stop-color="#11151c"/><stop offset="1" stop-color="#26808b"/></linearGradient>
+<pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 1h1M3 4h1" stroke="#fff" opacity=".17" stroke-width=".6"/></pattern>
+</defs>
+<path d="M21 560l17-91q9-47 70-68l79-32 11-52h84l13 52 80 32q62 21 71 68l16 91z" fill="url(#body)"/>
+<path d="M185 365l55 50 55-50-16-55h-81z" fill="url(#face)"/>
+<path d="M133 184q-18-19-22 7t18 57l19 8m199-72q18-19 22 7t-18 57l-19 8" fill="url(#face)"/>
+<path d="M130 137q5-86 108-91 102 5 112 91l-10 112q-6 46-46 79-25 23-55 25-32-2-58-25-39-33-44-79z" fill="url(#face)"/>
+<path d="M128 203q-17-44-12-88 2-54 53-73 34-31 82-25 71 0 98 49 22 37 4 116l-15 21-5-69q-45 8-88-30-36 42-102 48z" fill="url(#hair)"/>
+<path d="M127 115q33-70 109-75m-99 86q44-69 119-82m-98 80q50-64 112-70m-95 66q47-48 101-59m-16 27q31 37 75 36m-60-48q34 32 63 32" fill="none" stroke="#cf4455" opacity=".4" stroke-width="2"/>
+<path d="M151 204q24-15 53-3m70 0q29-12 53 3" fill="none" stroke="#211821" stroke-width="8" stroke-linecap="round"/>
+<path d="M153 219q24-13 49 0-25 9-49 0m124 0q25-13 48 0-24 9-48 0" fill="#35232c"/>
+<ellipse cx="179" cy="218" rx="6" ry="5" fill="#e96b74"/><ellipse cx="301" cy="218" rx="6" ry="5" fill="#60cdd5"/>
+<path d="M239 213l-13 52 15 7 15-7m-42 27q26 10 52 0" fill="none" stroke="#492936" stroke-width="4" stroke-linecap="round"/>
+<path d="M185 368l55 47-40 55-39-83m134-19l-55 47 40 55 39-83" fill="#20212a" stroke="#61717b" stroke-width="2"/>
+<path d="M240 415v145M76 444l-13 116m341-116 13 116" stroke="#81848b" opacity=".35" fill="none" stroke-width="2"/>
+<path d="M21 560l17-91q9-47 70-68l79-32 11-52q-52-40-61-68l-7-46q-25-62-5-104 38-80 115-82 98-2 112 88l-3 98-9 46q-8 40-58 72l13 48 80 32q62 21 71 68l16 91z" fill="url(#grain)" opacity=".55"/>
+</svg>
