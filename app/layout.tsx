@@ -1,4 +1,6 @@
+
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { siteUrl } from "../data/site";
 import "./globals.css";
 
@@ -78,7 +80,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             __html: JSON.stringify(personJsonLd).replace(/</g, "\\u003c"),
           }}
         />
+
         {children}
+
+        <Analytics />
       </body>
     </html>
   );
